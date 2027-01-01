@@ -1,0 +1,13 @@
+{
+  "name": "live-station",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "postStartCommand": "bash -lc 'cd /workspaces/live && nohup node server-standalone.js >/tmp/live.log 2>&1 & sleep 1; curl -s -o /dev/null -w \"health=%{http_code}\" http://127.0.0.1:8080/health || true'",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "live-station",
+      "visibility": "public",
+      "onAutoForward": "silent"
+    }
+  }
+}
