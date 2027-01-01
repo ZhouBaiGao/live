@@ -1,0 +1,12 @@
+{
+  "name": "live-station",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server-standalone.js",
+  "scripts": {
+    "start": "node server-standalone.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
